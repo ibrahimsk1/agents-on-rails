@@ -1,12 +1,10 @@
-# 🌷 Tulip
-
 **An automated development workflow that guides you from idea to working software, step by step.**
 
-Tulip is a systematic approach to building software that uses AI agents to automate workflow steps, ensuring quality through testing and clear documentation. Instead of wondering "what do I build next?", Tulip provides a clear, repeatable process that takes your project from concept to completion.
+Aor is a systematic approach to building software that uses AI agents to automate workflow steps, ensuring quality through testing and clear documentation. Instead of wondering "what do I build next?", Aor provides a clear, repeatable process that takes your project from concept to completion.
 
 ---
 
-## How Tulip Works: The Complete Flow
+## How Aor Works: The Complete Flow
 
 Here's the step-by-step flow that takes your project from idea to working software:
 
@@ -355,7 +353,7 @@ vortex/
 
 ### For Non-Technical Stakeholders
 
-Tulip ensures that:
+Aor ensures that:
 - **Everything is documented**: You can see what's being built and how
 - **Changes are tracked**: You know what changed between versions and why
 - **Quality is guaranteed**: Tests prove everything works before moving forward
